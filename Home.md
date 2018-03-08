@@ -15,11 +15,16 @@ https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/source/Home_you
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(46).png)
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(47).png)
 
+
                                                Task-2
 Step1:
 Created a twitter application by clicking on create new app
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(49).png)
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(50).png) 
+
+Step2:
+Generated consumer key, consumer_secret, access token, access token secret
+
 
 
 
