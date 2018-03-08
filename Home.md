@@ -13,5 +13,10 @@ Step3:
 Retrieved videos using API by assigning height and width
 https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/source/Home_youtube.html
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(46).png)
+![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(47).png)
+
+                                                         Task-2
+Step1:
+Created a twitter application by clicking on create new app
 
 
