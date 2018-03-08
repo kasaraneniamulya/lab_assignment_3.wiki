@@ -12,5 +12,6 @@ Created few menu items, search box and a search button
 Step3: 
 Retrieved videos using API by assigning height and width
 https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/source/Home_youtube.html
+![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(46).png)
 
 
