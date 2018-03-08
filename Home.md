@@ -1,5 +1,5 @@
-                                                   Lab_Assignment-3
-                                                        Task-1
+                                            Lab_Assignment-3
+                                                 Task-1
 
 Step1:
 Generated YouTube Data V3 API key from https://console.developers.google.com
@@ -15,10 +15,11 @@ https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/source/Home_you
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(46).png)
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(47).png)
 
-                                                         Task-2
+                                               Task-2
 Step1:
 Created a twitter application by clicking on create new app
 ![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(49).png)
+![](https://github.com/kasaraneniamulya/lab_assignment_3/blob/master/Documentation/Screenshot%20(50).png) 
 
 
 
